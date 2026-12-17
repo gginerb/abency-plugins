@@ -1,0 +1,28 @@
+{
+  "name": "abency-ads",
+  "displayName": "Google Ads & Meta Ads Manager for Agencies by Abency",
+  "version": "1.0.0",
+  "description": "Manage Google Ads and Meta Ads (Facebook Ads, Instagram Ads) for every client of your agency: PPC account audits, wasted spend and negative keywords, performance drop diagnosis, ROAS reports, ad copy, budget changes and new Google Search and Meta campaigns, each confirmed by you before it goes live.",
+  "author": {
+    "name": "Additiu Marketing Digital, S.L.",
+    "url": "https://abency.com"
+  },
+  "homepage": "https://abency.com",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "meta-ads",
+    "facebook-ads",
+    "instagram-ads",
+    "ppc",
+    "ppc-audit",
+    "paid-social",
+    "paid-search",
+    "negative-keywords",
+    "roas",
+    "ad-copy",
+    "campaign-management",
+    "marketing-agency",
+    "advertising"
+  ]
+}
