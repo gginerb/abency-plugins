@@ -1,9 +1,8 @@
 # Changelog
 
-## 1.0.1
+## 1.0.2
 
-- New plain icon.
-- The media step in meta-campaign treats the tool's answer as data and spells out the only command it runs.
+- The media step in meta-campaign reads the tool's answers as data only.
 
 ## 1.0.0
 
