@@ -1,0 +1,33 @@
+{
+  "name": "abency-social",
+  "displayName": "Social Media Scheduler & Analytics for Agencies by Abency",
+  "version": "1.0.0",
+  "description": "Schedule and publish Instagram, Facebook, LinkedIn, TikTok and YouTube posts, reels and carousels for every client of your agency: content calendars, client approval, Instagram reel music, Canva designs, Google Business Profile updates, social media reports and Instagram competitor benchmarks.",
+  "author": {
+    "name": "Additiu Marketing Digital, S.L.",
+    "url": "https://abency.com"
+  },
+  "homepage": "https://abency.com",
+  "repository": "https://github.com/gginerb/abency-plugins",
+  "documentationUrl": "https://abency.com/en/connect",
+  "supportUrl": "https://abency.com/en/contact",
+  "privacyPolicyUrl": "https://abency.com/en/privacy-policy",
+  "termsOfServiceUrl": "https://abency.com/en/terms-of-service",
+  "license": "MIT",
+  "keywords": [
+    "social-media",
+    "social-media-scheduler",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "tiktok",
+    "youtube",
+    "content-calendar",
+    "reels",
+    "carousel",
+    "social-media-analytics",
+    "client-approval",
+    "marketing-agency",
+    "community-manager"
+  ]
+}
