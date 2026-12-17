@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Smaller package: skills, connector and manifest only.
+
 ## 1.0.2
 
 - The media step in meta-campaign reads the tool's answers as data only.
